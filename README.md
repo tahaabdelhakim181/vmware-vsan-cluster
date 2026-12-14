@@ -1,19 +1,22 @@
 # VMware vSAN Cluster
 
-## Technology scope
-ESXi, vCenter, vSAN.
+**Technology stack:** VMware ESXi · vCenter · vSAN
 
-## Reference implementation workflow
-Check hardware and network compatibility, configure cluster and storage policies, and validate datastore health and workload availability.
+## Scope
+Reference architecture for hyperconverged storage. Original implementation report unavailable; no deployment results are claimed.
 
-## Documentation status
-This repository is being assembled as a technical portfolio. The workflow above is a reconstructed reference procedure, not a verified record of execution. Original project materials, software versions, configurations and test results remain to be verified.
+## Architecture
 
-## Validation criteria
-- Record environment prerequisites and versions.
-- Document configuration and architecture.
-- Capture functional test evidence and recovery procedures.
-- Record observed results and limitations.
+```mermaid
+flowchart LR
+ A["vCenter"] --> B["ESXi cluster"]
+ B --> C["vSAN datastore"]
+```
 
-## Security
-Exclude credentials, private keys, confidential infrastructure details and proprietary third-party material.
+## Documentation
+- [architecture/README.md](architecture/README.md)
+- [docs/implementation.md](docs/implementation.md)
+- [docs/troubleshooting.md](docs/troubleshooting.md)
+- [docs/validation.md](docs/validation.md)
+- [docs/security.md](docs/security.md)
+- [examples/README.md](examples/README.md)
