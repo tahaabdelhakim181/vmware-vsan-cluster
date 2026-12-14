@@ -16,9 +16,9 @@ flowchart LR
 ```
 
 ## Documentation
-- [architecture/README.md](architecture/README.md)
-- [docs/implementation.md](docs/implementation.md)
-- [docs/troubleshooting.md](docs/troubleshooting.md)
-- [docs/validation.md](docs/validation.md)
-- [docs/security.md](docs/security.md)
-- [examples/README.md](examples/README.md)
+- [Architecture](architecture/README.md)
+- [Implementation](docs/implementation.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Validation](docs/validation.md)
+- [Security](docs/security.md)
+- [Reference examples](examples/README.md)
