@@ -2,6 +2,8 @@
 
 **Technology stack:** VMware ESXi · vCenter · vSAN
 
+![VMware ESXi](https://img.shields.io/badge/VMware%20ESXi-334155?style=flat-square) ![vCenter](https://img.shields.io/badge/vCenter-334155?style=flat-square) ![vSAN](https://img.shields.io/badge/vSAN-334155?style=flat-square)
+
 ## Scope
 Reference architecture for hyperconverged storage. Original implementation report unavailable; no deployment results are claimed.
 
